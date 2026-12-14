@@ -93,6 +93,7 @@ def sell_item():
         print("Quantity Sold:", quantity)
         print("Total Bill: Rs.", bill)
         print("Sale completed successfully!")
+        print("Thank you.")
       else:
         print("Not enough stock available!")
 
